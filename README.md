@@ -85,8 +85,8 @@ To run the labs and capstone projects, your development environment must satisfy
 ### Quick Start
 ```bash
 # 1. Clone the repository
-git clone https://github.com/FirdowsRahaman/agentic-workflows-masterclass.git
-cd agentic-workflows-masterclass
+git clone https://github.com/FirdowsRahaman/production-agentic-workflows.git
+cd production-agentic-workflows
 
 
 # 2. Establish python environment
