@@ -17,7 +17,8 @@ The Enterprise Multi-Agent Intelligence Layer is an autonomous orchestration pla
 * **Classification**: Annex III, Point 5 (Critical Infrastructure & Enterprise Decision Support) / Article 6 High-Risk Systems.
 * **Risk Tier**: High-Risk (Subject to Chapter III obligations).
 * **Provider**: Enterprise Platform Engineering.
-* **Target Deployment Regions**: `eu-central-1` (Frankfurt, Germany), `eu-west-1` (Dublin, Ireland).
+* **Target Deployment Regions**: `eu-central-1` (Frankfurt, Germany), `eu-west-1` (Dublin, Ireland).  
+**Companion Guides**: [EU AI Act Annex IV & ISO 42001 Template](https://firdowsrahaman.github.io/guides/eu-ai-act-annex-iv-template.html) · [Art. 12 Logging Review Guide](https://firdowsrahaman.github.io/guides/eu-ai-act-art-12-logging-review-ai-agents.html) · [EU AI Act Technical Documentation Sprint](https://firdowsrahaman.github.io/solutions/eu-ai-act-technical-documentation.html)
 
 ---
 

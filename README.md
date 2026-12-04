@@ -167,6 +167,19 @@ This repository follows a **theory-first, implementation-focused** learning path
 
 ---
 
+## Enterprise Governance & Implementation Guides
+
+For production deployments of the patterns in this masterclass, see the companion engineering checklists and implementation blueprints:
+
+* **[AI Agent Permissions, Art. 14 Approvals & Audit Checklist](https://firdowsrahaman.github.io/guides/ai-agent-checklist.html)**
+* **[How to Pass an EU AI Act Art. 12 Logging Review](https://firdowsrahaman.github.io/guides/eu-ai-act-art-12-logging-review-ai-agents.html)**
+* **[EU AI Act Annex IV & ISO 42001 Technical Documentation Template](https://firdowsrahaman.github.io/guides/eu-ai-act-annex-iv-template.html)**
+* **[LLM Token Quotas, Model RBAC & Usage Control](https://firdowsrahaman.github.io/guides/ai-usage-control-rbac-quotas.html)**
+* **[Enterprise MCP Server Security & RBAC Checklist](https://firdowsrahaman.github.io/guides/mcp-security-checklist.html)**
+* **[Production Implementation Sprints](https://firdowsrahaman.github.io/solutions/)**
+
+---
+
 ## Contributing
 
 We welcome contributions!
