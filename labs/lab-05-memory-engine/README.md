@@ -12,7 +12,7 @@ Welcome to Lab 5! In this lab, we build a **Dual-Core Memory Engine** combining 
 ---
 
 ## Code Files
-- [**agent.py**](agent.py) — The Python script containing the episodic mock database, semantic database simulation, retrieval nodes, and write-behind extractor.
+- [**agent.py**](agent.py) - The Python script containing the episodic mock database, semantic database simulation, retrieval nodes, and write-behind extractor.
 
 ---
 

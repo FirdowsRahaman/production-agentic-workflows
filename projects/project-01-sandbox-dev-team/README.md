@@ -15,7 +15,7 @@ Build a self-correcting development loop. The agent acts as an autonomous coder:
 ---
 
 ## Code Files
-- [**agent.py**](agent.py) — The main developer agent script containing file writing methods, execution sandboxes, and loop conditions.
+- [**agent.py**](agent.py) - The main developer agent script containing file writing methods, execution sandboxes, and loop conditions.
 
 ---
 

@@ -12,7 +12,7 @@ Welcome to Lab 3! In this lab, we implement an **Orchestrator-Worker (Supervisor
 ---
 
 ## Code Files
-- [**agent.py**](agent.py) — The Python script implementing the supervisor state machine, researcher agent, and coder agent.
+- [**agent.py**](agent.py) - The Python script implementing the supervisor state machine, researcher agent, and coder agent.
 
 ---
 

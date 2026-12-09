@@ -15,7 +15,7 @@ Ensure clinical safety and validation boundaries. The agent workflow contains:
 ---
 
 ## Code Files
-- [**agent.py**](agent.py) — The clinical support agent file containing safety guards, retrieval methods, and physician approval console checks.
+- [**agent.py**](agent.py) - The clinical support agent file containing safety guards, retrieval methods, and physician approval console checks.
 
 ---
 

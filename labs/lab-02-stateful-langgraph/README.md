@@ -13,7 +13,7 @@ Welcome to Lab 2! In this lab, we build a **Stateful Agent Workflow** illustrati
 ---
 
 ## Code Files
-- [**agent.py**](agent.py) — The Python script demonstrating the LangGraph loop, nodes, and conditional edges.
+- [**agent.py**](agent.py) - The Python script demonstrating the LangGraph loop, nodes, and conditional edges.
 
 ---
 

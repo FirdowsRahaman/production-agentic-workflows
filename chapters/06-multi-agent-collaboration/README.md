@@ -182,6 +182,6 @@ When selecting an orchestration framework, evaluate how they manage state, memor
 ## What's Next?
 
 Put theory into practice:
-- **[Lab 8: Collaborative Agents with Google ADK](../../labs/lab-08-google-adk/README.md)** — Build specialized agents, custom tools, and collaborative sequential workflows using the Google ADK Python SDK.
+- **[Lab 8: Collaborative Agents with Google ADK](../../labs/lab-08-google-adk/README.md)** - Build specialized agents, custom tools, and collaborative sequential workflows using the Google ADK Python SDK.
 
 After completing the lab, proceed to **[Chapter 7: Human-in-the-Loop (HITL)](../07-human-in-the-loop/README.md)** to learn how to pause these workflows for user validation.

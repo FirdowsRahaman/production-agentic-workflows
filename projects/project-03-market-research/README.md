@@ -13,7 +13,7 @@ Decouple and map complex information streams. The agent workflow contains:
 ---
 
 ## Code Files
-- [**agent.py**](agent.py) — The market research script containing search APIs, entity relationship extractors, and compiler nodes.
+- [**agent.py**](agent.py) - The market research script containing search APIs, entity relationship extractors, and compiler nodes.
 
 ---
 

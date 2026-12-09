@@ -12,7 +12,7 @@ Welcome to Lab 4! In this lab, we implement a **Human-in-the-Loop (HITL) Breakpo
 ---
 
 ## Code Files
-- [**agent.py**](agent.py) — The Python script illustrating the transaction generation node, the breakpoint prompt, and the database node execution.
+- [**agent.py**](agent.py) - The Python script illustrating the transaction generation node, the breakpoint prompt, and the database node execution.
 
 ---
 

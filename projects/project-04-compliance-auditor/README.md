@@ -13,7 +13,7 @@ Automate regulatory compliance. The agent workflow contains:
 ---
 
 ## Code Files
-- [**agent.py**](agent.py) — The compliance risk script containing schemas, document parsing nodes, and corrective warning memo functions.
+- [**agent.py**](agent.py) - The compliance risk script containing schemas, document parsing nodes, and corrective warning memo functions.
 
 ---
 

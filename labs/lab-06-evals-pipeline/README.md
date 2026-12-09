@@ -13,7 +13,7 @@ Welcome to Lab 6! In this lab, we build an automated **Agent Evaluation Pipeline
 ---
 
 ## Code Files
-- [**agent.py**](agent.py) — The Python script implementing the test datasets, simulated agent runs, LLM judge connector, and scoring reports.
+- [**agent.py**](agent.py) - The Python script implementing the test datasets, simulated agent runs, LLM judge connector, and scoring reports.
 
 ---
 

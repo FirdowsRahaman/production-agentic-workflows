@@ -110,40 +110,40 @@ This repository follows a **theory-first, implementation-focused** learning path
 *Deep dive into architectural patterns, mathematical mechanics, and engineering design.*
 
 - **Level 1: Foundations of Agentic Reasoning**
-  - [Chapter 1: Defining the Agent Paradigm](chapters/01-defining-the-agent/README.md) — Autonomy boundaries, agentic loops, and context constraints.
-  - [Chapter 2: Moving Beyond Static RAG](chapters/02-moving-beyond-rag/README.md) — Resolving retrieval failure modes via active retrieval loops.
-  - [Chapter 3: Cognitive Design Patterns](chapters/03-cognitive-patterns/README.md) — Plan-and-Execute, ReAct, and Self-Reflection frameworks.
-  - [Chapter 4: Tool Use & Stateless Core](chapters/04-tool-use/README.md) — Structured tool output, timeout handles, and error recovery loops.
+  - [Chapter 1: Defining the Agent Paradigm](chapters/01-defining-the-agent/README.md) - Autonomy boundaries, agentic loops, and context constraints.
+  - [Chapter 2: Moving Beyond Static RAG](chapters/02-moving-beyond-rag/README.md) - Resolving retrieval failure modes via active retrieval loops.
+  - [Chapter 3: Cognitive Design Patterns](chapters/03-cognitive-patterns/README.md) - Plan-and-Execute, ReAct, and Self-Reflection frameworks.
+  - [Chapter 4: Tool Use & Stateless Core](chapters/04-tool-use/README.md) - Structured tool output, timeout handles, and error recovery loops.
 - **Level 2: Advanced Orchestration Frameworks**
-  - [Chapter 5: Stateful Agent Workflows](chapters/05-stateful-workflows/README.md) — Cyclic state graphs, node transitions, and thread checkpointers.
-  - [Chapter 6: Multi-Agent Collaboration Patterns](chapters/06-multi-agent-collaboration/README.md) — Supervisor routing, peer-to-peer choreography, and state boundaries.
-  - [Chapter 7: Human-in-the-Loop (HITL)](chapters/07-human-in-the-loop/README.md) — Interrupt conditions, manual state overrides, and time-travel debugging.
-  - [Chapter 8: Persistent Memory & Context Management](chapters/08-persistent-memory/README.md) — Episodic vs. semantic memory, associative indexing, and GraphRAG.
+  - [Chapter 5: Stateful Agent Workflows](chapters/05-stateful-workflows/README.md) - Cyclic state graphs, node transitions, and thread checkpointers.
+  - [Chapter 6: Multi-Agent Collaboration Patterns](chapters/06-multi-agent-collaboration/README.md) - Supervisor routing, peer-to-peer choreography, and state boundaries.
+  - [Chapter 7: Human-in-the-Loop (HITL)](chapters/07-human-in-the-loop/README.md) - Interrupt conditions, manual state overrides, and time-travel debugging.
+  - [Chapter 8: Persistent Memory & Context Management](chapters/08-persistent-memory/README.md) - Episodic vs. semantic memory, associative indexing, and GraphRAG.
 - **Level 3: Enterprise-Grade AgentOps**
-  - [Chapter 9: Agent Guardrails & Security](chapters/09-guardrails-security/README.md) — Prompt injection defense, PII scrubbing, and sandboxed execution rules.
-  - [Chapter 10: Observability & Tracing](chapters/10-observability-tracing/README.md) — Telemetry tracing, span collection, and path auditing (Phoenix/LangSmith).
-  - [Chapter 11: Evaluation Pipelines](chapters/11-evaluation-pipelines/README.md) — LLM-as-a-judge patterns, golden evaluation datasets, and deterministic assertions.
-  - [Chapter 12: Production Deployment & Serving](chapters/12-deployment-serving/README.md) — Server-Sent Events (SSE), distributed session locking with Redis, and message queues.
-  - [Chapter 13: Context Caching & KV-Cache Optimization](chapters/13-context-caching/README.md) — KV attention math, prefix matching constraints, and token billing economics.
-  - [Chapter 14: The Future of Agents](chapters/14-future-of-agents/README.md) — Vision/voice loops, local runtimes (Ollama/SLMs), and desktop-automation environments.
+  - [Chapter 9: Agent Guardrails & Security](chapters/09-guardrails-security/README.md) - Prompt injection defense, PII scrubbing, and sandboxed execution rules.
+  - [Chapter 10: Observability & Tracing](chapters/10-observability-tracing/README.md) - Telemetry tracing, span collection, and path auditing (Phoenix/LangSmith).
+  - [Chapter 11: Evaluation Pipelines](chapters/11-evaluation-pipelines/README.md) - LLM-as-a-judge patterns, golden evaluation datasets, and deterministic assertions.
+  - [Chapter 12: Production Deployment & Serving](chapters/12-deployment-serving/README.md) - Server-Sent Events (SSE), distributed session locking with Redis, and message queues.
+  - [Chapter 13: Context Caching & KV-Cache Optimization](chapters/13-context-caching/README.md) - KV attention math, prefix matching constraints, and token billing economics.
+  - [Chapter 14: The Future of Agents](chapters/14-future-of-agents/README.md) - Vision/voice loops, local runtimes (Ollama/SLMs), and desktop-automation environments.
 
 ### Practice: Labs
 *Implement core components from scratch to master the low-level mechanics.*
 
-- <img src="https://img.shields.io/badge/Lab_01-0284C7?style=flat-square" alt="Lab 01"/> **[The Vanilla ReAct Loop](labs/lab-01-vanilla-react/README.md)** — Implement a complete planning, tool execution, and self-reflection loop in pure Python without framework wrappers.
-- <img src="https://img.shields.io/badge/Lab_02-0284C7?style=flat-square" alt="Lab 02"/> **[Stateful LangGraph](labs/lab-02-stateful-langgraph/README.md)** — Design cyclic state graphs with node updates, state mergers, and thread-level state restoration.
-- <img src="https://img.shields.io/badge/Lab_03-0284C7?style=flat-square" alt="Lab 03"/> **[Supervisor Team](labs/lab-03-supervisor-team/README.md)** — Implement a supervisor router that coordinates task delegation, output aggregation, and worker control loops.
-- <img src="https://img.shields.io/badge/Lab_04-0284C7?style=flat-square" alt="Lab 04"/> **[Human Interruption](labs/lab-04-human-interruption/README.md)** — Pause state graphs before high-risk operations to allow manual validation and state modifications.
-- <img src="https://img.shields.io/badge/Lab_05-0284C7?style=flat-square" alt="Lab 05"/> **[Dual-Core Memory Engine](labs/lab-05-memory-engine/README.md)** — Build a memory manager coordinating short-term conversational threads alongside long-term semantic embeddings in SQLite.
-- <img src="https://img.shields.io/badge/Lab_06-0284C7?style=flat-square" alt="Lab 06"/> **[Evals Pipeline](labs/lab-06-evals-pipeline/README.md)** — Configure automated evaluation suites that run test assertions and compute similarity/completeness scores via LLM judges.
-- <img src="https://img.shields.io/badge/Lab_07-0284C7?style=flat-square" alt="Lab 07"/> **[Corrective RAG (CRAG) Engine](labs/lab-07-agentic-rag/README.md)** — Build an advanced RAG pipeline with document grading, query expansion, and web search fallback routes.
-- <img src="https://img.shields.io/badge/Lab_08-0284C7?style=flat-square" alt="Lab 08"/> **[Collaborative Agents with Google ADK](labs/lab-08-google-adk/README.md)** — Orchestrate sequential collaborative workflows using Google's Agent Development Kit, exposing custom tools and native MCP server interfaces.
-- <img src="https://img.shields.io/badge/Lab_09-0284C7?style=flat-square" alt="Lab 09"/> **[Sovereign European Agent with Mistral AI & vLLM](labs/lab-09-mistral-sovereign-agent/README.md)** — Build a GDPR-compliant autonomous agent using Mistral Large / Codestral with private vLLM sovereign inference and zero data egress.
+- <img src="https://img.shields.io/badge/Lab_01-0284C7?style=flat-square" alt="Lab 01"/> **[The Vanilla ReAct Loop](labs/lab-01-vanilla-react/README.md)** - Implement a complete planning, tool execution, and self-reflection loop in pure Python without framework wrappers.
+- <img src="https://img.shields.io/badge/Lab_02-0284C7?style=flat-square" alt="Lab 02"/> **[Stateful LangGraph](labs/lab-02-stateful-langgraph/README.md)** - Design cyclic state graphs with node updates, state mergers, and thread-level state restoration.
+- <img src="https://img.shields.io/badge/Lab_03-0284C7?style=flat-square" alt="Lab 03"/> **[Supervisor Team](labs/lab-03-supervisor-team/README.md)** - Implement a supervisor router that coordinates task delegation, output aggregation, and worker control loops.
+- <img src="https://img.shields.io/badge/Lab_04-0284C7?style=flat-square" alt="Lab 04"/> **[Human Interruption](labs/lab-04-human-interruption/README.md)** - Pause state graphs before high-risk operations to allow manual validation and state modifications.
+- <img src="https://img.shields.io/badge/Lab_05-0284C7?style=flat-square" alt="Lab 05"/> **[Dual-Core Memory Engine](labs/lab-05-memory-engine/README.md)** - Build a memory manager coordinating short-term conversational threads alongside long-term semantic embeddings in SQLite.
+- <img src="https://img.shields.io/badge/Lab_06-0284C7?style=flat-square" alt="Lab 06"/> **[Evals Pipeline](labs/lab-06-evals-pipeline/README.md)** - Configure automated evaluation suites that run test assertions and compute similarity/completeness scores via LLM judges.
+- <img src="https://img.shields.io/badge/Lab_07-0284C7?style=flat-square" alt="Lab 07"/> **[Corrective RAG (CRAG) Engine](labs/lab-07-agentic-rag/README.md)** - Build an advanced RAG pipeline with document grading, query expansion, and web search fallback routes.
+- <img src="https://img.shields.io/badge/Lab_08-0284C7?style=flat-square" alt="Lab 08"/> **[Collaborative Agents with Google ADK](labs/lab-08-google-adk/README.md)** - Orchestrate sequential collaborative workflows using Google's Agent Development Kit, exposing custom tools and native MCP server interfaces.
+- <img src="https://img.shields.io/badge/Lab_09-0284C7?style=flat-square" alt="Lab 09"/> **[Sovereign European Agent with Mistral AI & vLLM](labs/lab-09-mistral-sovereign-agent/README.md)** - Build a GDPR-compliant autonomous agent using Mistral Large / Codestral with private vLLM sovereign inference and zero data egress.
 
 ### Production Recipes
 *End-to-end performance and infrastructure patterns combining state-of-the-art tools.*
 
-- <img src="https://img.shields.io/badge/Recipe_01-7C3AED?style=flat-square" alt="Recipe 01"/> **[Weaviate + Polars + Claude Context Caching](recipes/weaviate-polars-claude-caching/README.md)** — High-throughput columnar preprocessing (Polars Arrow SIMD), isolated vector memory (Weaviate v4 hybrid search), and 90% cost-reduced Claude prompt context caching, deployed via AWS CloudFormation in `eu-central-1` (Frankfurt) or GCP Cloud Run in `europe-west4` (Netherlands).
+- <img src="https://img.shields.io/badge/Recipe_01-7C3AED?style=flat-square" alt="Recipe 01"/> **[Weaviate + Polars + Claude Context Caching](recipes/weaviate-polars-claude-caching/README.md)** - High-throughput columnar preprocessing (Polars Arrow SIMD), isolated vector memory (Weaviate v4 hybrid search), and 90% cost-reduced Claude prompt context caching, deployed via AWS CloudFormation in `eu-central-1` (Frankfurt) or GCP Cloud Run in `europe-west4` (Netherlands).
 
 ### Mastery: Capstone Projects
 *Deploy production-ready solutions modeled after enterprise workloads.*

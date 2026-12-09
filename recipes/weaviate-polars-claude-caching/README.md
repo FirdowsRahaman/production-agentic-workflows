@@ -14,7 +14,7 @@
 
 > **Target Cloud Regions**: AWS `eu-central-1` (Frankfurt, Germany) / GCP `europe-west4` (Eemshaven, Netherlands)  
 > **Compliance Standard**: EU AI Act (Regulation EU 2024/1689 Annex IV) & GDPR Sovereign Data Residency  
-> **Author**: Firdows Rahaman — AI/ML Lead & Enterprise Architect  
+> **Author**: Firdows Rahaman - AI/ML Lead & Enterprise Architect  
 > **License**: MIT
 
 ---

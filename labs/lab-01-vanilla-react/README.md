@@ -13,7 +13,7 @@ Welcome to Lab 1! In this lab, we build a fully functioning **ReAct (Reason + Ac
 ---
 
 ## Code Files
-- [**agent.py**](agent.py) — The core Python script containing the tool registry, ReAct loop, and execution logic.
+- [**agent.py**](agent.py) - The core Python script containing the tool registry, ReAct loop, and execution logic.
 
 ---
 
